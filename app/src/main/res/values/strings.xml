@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MiAppOrganizador</string>
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="inicio">Inicio</string>
+    <string name="agenda">Agenda</string>
+    <string name="configuracion">Configuración</string>
+    <string name="pendientes">Pendientes</string>
+    <string name="en_progreso">En Progreso</string>
+    <string name="completadas">Completadas</string>
+    <string name="buscar">Buscar</string>
+    <string name="acerca_de">Acerca de</string>
+</resources>
